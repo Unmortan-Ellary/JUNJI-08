@@ -8,7 +8,7 @@
 - **Wide Panorama:** Voice stereo spread support with `Delay` and Lush `Reverb` modules.
 - **Simplicity:** Easy to understand interface, curated features with "less is more" ideology.
 - **Dependency-Free:** Completely offline, No downloads, no Python, no Node.js - just a single compact (100~ kb) HTML file that runs in your browser.
-- **Open Source:** under the Apache 2.0 License.
+- **Open Source:** Under the Apache 2.0 License.
 
 ### What's new?
 - v0.601 Release.
